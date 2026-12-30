@@ -1,6 +1,6 @@
 # Waxy Squish
 
-A fun ASMR tower obby for Roblox.
+A fun ASMR tower obby i made on Roblox.
 
 **Play it:** https://www.roblox.com/games/87165948450063
 
