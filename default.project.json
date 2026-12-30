@@ -1,0 +1,10 @@
+{
+  "name": "WaxySquish",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": { "$properties": { "StreamingEnabled": false } },
+    "ReplicatedStorage": { "Wax": { "$path": "src/shared" } },
+    "ServerScriptService": { "TowerBuilder": { "$path": "src/server/TowerBuilder" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "WaxClient": { "$path": "src/client/WaxClient.client.luau" } } }
+  }
+}
