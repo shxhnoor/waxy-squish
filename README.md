@@ -1,6 +1,6 @@
 # Waxy Squish
 
-A cozy ASMR tower obby for Roblox. Every platform is dipped in wax that cracks where you step, showing the cute object underneath.
+A fun ASMR tower obby for Roblox.
 
 **Play it:** https://www.roblox.com/games/87165948450063
 
