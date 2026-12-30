@@ -8,11 +8,9 @@ A fun ASMR tower obby for Roblox.
 
 - 12 themed levels, from Candle Cottage to New Year's Eve
 - 76 objects to climb, including cakes, animals, pumpkins and ornaments
-- Wax that breaks into jagged pieces under your feet, then grows back
-- Moving and squishy platforms, seasonal weather and music
 - Two checkpoints per level, and a respawn when you fall
 
-## Open it
+## how to open it
 
 Open `WaxySquish.rbxlx` in Roblox Studio and press Play. The tower is built when the game starts, so the editor looks empty until then.
 
